@@ -1,1 +1,1 @@
-Welcome to the PA_Facens22_ConnectBus wiki!
+Projeto Mobile que consiste na criação de um aplicativo funcional e que auxilie a vida cotidiana das pessoas.
